@@ -1,0 +1,463 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/07_phylogeny/trees/narna_levi.trim.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 368739
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 25 sequences with 494 amino-acid sites
+Number of constant sites: 6 (= 1.21457% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 6 (= 1.21457% of all sites)
+Number of parsimony informative sites: 477
+Number of distinct site patterns: 494
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: PMB+R3
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+PMB+R3           -20370.315   40842.630 - 1.36e-17   40854.630 - 1.06e-14   41056.959 +    0.369
+Q.PFAM+I+R3      -20367.266   40838.531 - 1.06e-16   40851.030 - 6.43e-14   41057.063 +     0.35
+PMB+I+R3         -20368.644   40841.289 - 2.66e-17   40853.788 - 1.62e-14   41059.821 +   0.0883
+Q.PFAM+R3        -20371.926   40845.851 - 2.72e-18   40857.851 - 2.12e-15   41060.180 +   0.0737
+Q.PFAM+R4        -20365.731   40837.463 -  1.8e-16   40850.472 -  8.5e-14   41060.197 +   0.0731
+Q.PFAM+I+R4      -20363.265   40834.530 - 7.81e-16   40848.061 - 2.84e-13   41061.467 -   0.0387
+PMB+R4           -20368.845   40843.690 - 8.01e-18   40856.699 - 3.78e-15   41066.424 -  0.00325
+Q.PFAM+F+I+R3    -20313.537   40769.074 +    0.128   40793.301 +    0.221   41067.454 -  0.00194
+BLOSUM62+F+R3    -20318.153   40776.307 -  0.00343   40799.806 -  0.00854   41070.484 - 0.000427
+PMB+I+R4         -20368.179   40844.358 - 5.73e-18   40857.888 - 2.09e-15   41071.295 - 0.000285
+Q.PFAM+F+R4      -20312.695   40769.389 +    0.109   40794.358 +     0.13   41071.972 - 0.000203
+Q.PFAM+F+R3      -20318.976   40777.951 -  0.00151   40801.450 -  0.00375   41072.129 - 0.000188
+BLOSUM62+F+I+R3  -20315.939   40773.878 -   0.0116   40798.106 -     0.02   41072.258 - 0.000176
+Q.PFAM+F+I+R4    -20309.807   40765.614 +     0.72   40791.338 +    0.589   41072.399 - 0.000164
+BLOSUM62+F+R4    -20314.703   40773.406 -   0.0146   40798.375 -   0.0175   41075.988 - 2.72e-05
+BLOSUM62+F+I+R4  -20313.882   40773.764 -   0.0122   40799.488 -     0.01   41080.549 - 2.78e-06
+VT+F+R3          -20329.232   40798.464 -  5.3e-08   40821.962 - 1.32e-07   41092.641 - 6.59e-09
+LG+F+I+R3        -20326.892   40795.784 - 2.02e-07   40820.012 -  3.5e-07   41094.165 - 3.08e-09
+VT+F+I+R3        -20327.175   40796.350 - 1.52e-07   40820.578 - 2.64e-07   41094.730 - 2.32e-09
+LG+F+R4          -20324.352   40792.703 - 9.44e-07   40817.672 - 1.13e-06   41095.286 - 1.76e-09
+LG+F+R3          -20331.036   40802.072 - 8.72e-09   40825.571 - 2.17e-08   41096.249 - 1.08e-09
+LG+F+I+R4        -20321.936   40789.871 - 3.89e-06   40815.595 - 3.18e-06   41096.656 - 8.85e-10
+VT+F+R4          -20326.425   40796.850 - 1.19e-07   40821.819 - 1.42e-07   41099.433 - 2.21e-10
+VT+F+I+R4        -20325.549   40797.097 - 1.05e-07   40822.821 - 8.59e-08   41103.882 - 2.39e-11
+PMB+F+R3         -20335.882   40811.764 - 6.86e-11   40835.263 - 1.71e-10   41105.942 - 8.53e-12
+PMB+F+I+R3       -20334.173   40810.345 - 1.39e-10   40834.573 - 2.41e-10   41108.725 - 2.12e-12
+RTREV+F+R4       -20331.881   40807.761 - 5.07e-10   40832.730 - 6.05e-10   41110.344 - 9.44e-13
+RTREV+F+I+R3     -20335.149   40812.297 - 5.25e-11   40836.525 - 9.08e-11   41110.677 - 7.99e-13
+RTREV+F+R3       -20339.539   40819.078 - 1.77e-12   40842.577 - 4.41e-12   41113.256 -  2.2e-13
+RTREV+F+I+R4     -20330.522   40807.044 - 7.26e-10   40832.768 - 5.94e-10   41113.829 - 1.65e-13
+PMB+F+R4         -20333.900   40811.801 - 6.73e-11   40836.770 - 8.03e-11   41114.383 - 1.25e-13
+PMB+F+I+R4       -20333.188   40812.377 - 5.05e-11   40838.101 - 4.13e-11   41119.162 - 1.15e-14
+BLOSUM62+R3      -20401.717   40905.434 - 3.13e-31   40917.434 - 2.45e-28   41119.763 -  8.5e-15
+BLOSUM62+I+R3    -20399.398   40902.795 - 1.17e-30   40915.294 - 7.14e-28   41121.327 - 3.89e-15
+VT+R3            -20403.052   40908.103 - 8.25e-32   40920.103 - 6.45e-29   41122.433 - 2.24e-15
+WAG+F+R3         -20344.189   40828.378 - 1.69e-14   40851.877 - 4.21e-14   41122.556 -  2.1e-15
+WAG+F+R4         -20338.580   40821.160 - 6.25e-13   40846.129 - 7.46e-13   41123.743 - 1.16e-15
+WAG+F+I+R3       -20342.062   40826.125 - 5.22e-14   40850.352 - 9.03e-14   41124.505 - 7.94e-16
+VT+I+R3          -20401.234   40906.469 - 1.87e-31   40918.968 - 1.14e-28   41125.001 -  6.2e-16
+BLOSUM62+R4      -20398.598   40903.196 - 9.59e-31   40916.205 - 4.53e-28   41125.930 - 3.89e-16
+WAG+F+I+R4       -20337.866   40821.732 - 4.69e-13   40847.456 - 3.84e-13   41128.518 - 1.07e-16
+VT+R4            -20400.549   40907.098 - 1.36e-31   40920.107 - 6.43e-29   41129.833 - 5.53e-17
+BLOSUM62+I+R4    -20397.576   40903.152 -  9.8e-31   40916.683 - 3.56e-28   41130.089 - 4.87e-17
+VT+I+R4          -20399.920   40907.841 -  9.4e-32   40921.371 - 3.42e-29   41134.778 - 4.67e-18
+LG+I+R3          -20409.891   40923.782 - 3.25e-35   40936.281 - 1.98e-32   41142.314 - 1.08e-19
+LG+R4            -20407.259   40920.519 - 1.66e-34   40933.528 - 7.84e-32   41143.253 - 6.74e-20
+LG+R3            -20413.590   40929.179 - 2.19e-36   40941.179 - 1.71e-33   41143.508 - 5.93e-20
+LG+I+R4          -20405.081   40918.162 -  5.4e-34   40931.692 - 1.96e-31   41145.099 - 2.68e-20
+LG+R5            -20406.926   40923.852 - 3.14e-35   40937.916 - 8.74e-33   41154.991 -  1.9e-22
+LG+I+G4          -20425.627   40949.254 - 9.56e-41   40960.290 - 1.21e-37   41155.178 - 1.73e-22
+LG+G4            -20436.555   40969.110 - 4.66e-45   40979.681 - 7.45e-42   41170.831 - 6.92e-26
+WAG+R3           -20447.976   40997.952 - 2.55e-51   41009.952 - 1.99e-48   41212.281 - 6.91e-35
+WAG+I+R3         -20446.364   40996.727 -  4.7e-51   41009.226 - 2.86e-48   41215.259 - 1.56e-35
+WAG+R4           -20443.456   40992.912 - 3.16e-50   41005.921 - 1.49e-47   41215.646 - 1.28e-35
+WAG+I+R4         -20442.951   40993.903 - 1.93e-50   41007.434 - 7.01e-48   41220.840 - 9.57e-37
+LG+I+R2          -20459.886   41019.771 - 4.65e-56   41031.284 - 4.64e-53   41229.898 - 1.03e-38
+LG+R2            -20474.986   41047.972 -  3.5e-62   41059.008 - 4.43e-59   41253.896 - 6.35e-44
+Q.YEAST+F+I+R3   -20411.089   40964.178 - 5.49e-44   40988.406 -  9.5e-44   41262.558 - 8.35e-46
+Q.YEAST+F+R4     -20409.024   40962.047 - 1.59e-43   40987.016 -  1.9e-43   41264.630 - 2.97e-46
+Q.YEAST+F+I+R4   -20405.961   40957.922 - 1.25e-42   40983.646 - 1.03e-42   41264.707 - 2.85e-46
+Q.YEAST+F+R3     -20416.439   40972.878 - 7.09e-46   40996.377 - 1.77e-45   41267.055 - 8.82e-47
+Q.INSECT+F+I+R3  -20444.954   41031.908 - 1.08e-58   41056.136 - 1.86e-58   41330.288 - 1.64e-60
+Q.INSECT+F+R4    -20442.846   41029.693 - 3.26e-58   41054.662 - 3.89e-58   41332.275 - 6.07e-61
+Q.INSECT+F+I+R4  -20440.691   41027.382 - 1.04e-57   41053.106 - 8.47e-58   41334.167 - 2.36e-61
+Q.INSECT+F+R3    -20450.884   41041.768 - 7.79e-61   41065.267 - 1.94e-60   41335.945 - 9.68e-62
+CPREV+F+R4       -20453.883   41051.766 - 5.25e-63   41076.736 - 6.27e-63   41354.349 - 9.77e-66
+CPREV+F+R3       -20460.714   41061.429 - 4.19e-65   41084.928 - 1.04e-64   41355.606 - 5.21e-66
+CPREV+F+I+R4     -20455.302   41056.604 - 4.67e-64   41082.328 - 3.82e-64   41363.390 - 1.06e-67
+CPREV+F+I+R3     -20461.698   41065.396 - 5.76e-66   41089.624 - 9.96e-66   41363.776 - 8.76e-68
+CPREV+R3         -20546.547   41195.094 - 3.95e-94   41207.094 - 3.09e-91   41409.423 - 1.07e-77
+CPREV+R4         -20541.237   41188.475 - 1.08e-92   41201.484 - 5.11e-90   41411.209 - 4.39e-78
+CPREV+I+R3       -20547.823   41199.646 - 4.06e-95   41212.145 - 2.47e-92   41418.178 - 1.35e-79
+CPREV+I+R4       -20542.517   41193.034 - 1.11e-93   41206.565 - 4.03e-91   41419.971 -  5.5e-80
+Q.INSECT+I+R3    -20558.406   41220.813 - 1.03e-99   41233.312 - 6.27e-97   41439.345 - 3.41e-84
+Q.INSECT+R4      -20555.840   41217.681 - 4.92e-99   41230.690 - 2.32e-96   41440.415 -    2e-84
+Q.INSECT+I+R4    -20554.880   41217.760 - 4.73e-99   41231.291 - 1.72e-96   41444.697 - 2.35e-85
+Q.INSECT+R3      -20564.415   41230.830 - 6.87e-102   41242.830 - 5.37e-99   41445.159 - 1.86e-85
+RTREV+R4         -20583.791   41273.582 - 3.58e-111   41286.591 - 1.69e-108   41496.316 - 1.45e-96
+RTREV+I+R3       -20587.902   41279.804 - 1.59e-112   41292.303 - 9.71e-110   41498.336 - 5.29e-97
+RTREV+I+R4       -20582.308   41272.617 - 5.8e-111   41286.148 - 2.11e-108   41499.554 - 2.88e-97
+RTREV+R3         -20591.935   41285.869 - 7.68e-114   41297.869 -   6e-111   41500.199 - 2.08e-97
+Q.YEAST+I+R3     -20589.890   41283.780 - 2.18e-113   41296.279 - 1.33e-110   41502.312 - 7.24e-98
+Q.YEAST+R4       -20587.840   41281.679 - 6.24e-113   41294.688 - 2.95e-110   41504.414 - 2.53e-98
+Q.YEAST+I+R4     -20586.194   41280.389 - 1.19e-112   41293.920 - 4.33e-110   41507.326 - 5.91e-99
+Q.YEAST+R3       -20595.905   41293.809 - 1.45e-115   41305.809 - 1.13e-112   41508.138 - 3.93e-99
+JTTDCMUT+F+I+R3  -20547.474   41236.948 - 3.22e-103   41261.175 - 5.58e-103   41535.328 - 4.9e-105
+JTTDCMUT+F+R3    -20551.180   41242.359 - 2.16e-104   41265.858 - 5.37e-104   41536.537 - 2.68e-105
+JTTDCMUT+F+R4    -20545.496   41234.992 - 8.57e-103   41259.961 - 1.02e-102   41537.575 - 1.59e-105
+JTTDCMUT+F+I+R4  -20544.068   41234.136 - 1.32e-102   41259.860 - 1.08e-102   41540.922 - 2.99e-106
+JTT+F+I+R3       -20551.576   41245.151 - 5.33e-105   41269.379 - 9.23e-105   41543.532 - 8.11e-107
+JTT+F+R3         -20555.433   41250.866 - 3.06e-106   41274.364 - 7.63e-106   41545.043 - 3.81e-107
+JTT+F+R4         -20550.158   41244.316 - 8.1e-105   41269.285 - 9.67e-105   41546.899 - 1.51e-107
+JTT+F+I+R4       -20548.252   41242.504 -   2e-104   41268.227 - 1.64e-104   41549.289 - 4.56e-108
+JTTDCMUT+R3      -20619.201   41340.402 - 1.11e-125   41352.402 - 8.65e-123   41554.732 -   3e-109
+JTTDCMUT+I+R3    -20616.306   41336.611 - 7.36e-125   41349.110 - 4.48e-122   41555.143 - 2.44e-109
+JTT+R3           -20619.477   41340.955 - 8.39e-126   41352.955 - 6.56e-123   41555.284 - 2.28e-109
+JTT+I+R3         -20616.420   41336.840 - 6.57e-125   41349.339 -   4e-122   41555.372 - 2.18e-109
+JTTDCMUT+R4      -20613.434   41332.869 - 4.78e-124   41345.878 - 2.26e-121   41555.603 - 1.94e-109
+JTT+R4           -20614.543   41335.086 - 1.58e-124   41348.095 - 7.45e-122   41557.820 - 6.4e-110
+JTTDCMUT+I+R4    -20613.031   41334.063 - 2.63e-124   41347.594 - 9.57e-122   41561.000 - 1.31e-110
+JTT+I+R4         -20613.309   41334.619 - 1.99e-124   41348.150 - 7.25e-122   41561.556 - 9.89e-111
+MTINV+F+R4       -20586.030   41316.060 - 2.14e-120   41341.029 - 2.55e-120   41618.643 - 3.97e-123
+MTINV+F+I+R4     -20583.892   41313.784 - 6.66e-120   41339.508 - 5.45e-120   41620.569 - 1.52e-123
+DCMUT+F+R4       -20587.020   41318.040 - 7.94e-121   41343.009 - 9.47e-121   41620.622 - 1.48e-123
+DAYHOFF+F+R4     -20587.956   41319.913 - 3.11e-121   41344.882 - 3.71e-121   41622.495 - 5.79e-124
+DCMUT+F+R3       -20595.426   41330.851 - 1.31e-123   41354.350 - 3.27e-123   41625.028 - 1.63e-124
+DCMUT+F+I+R4     -20586.293   41318.586 - 6.04e-121   41344.310 - 4.94e-121   41625.371 - 1.37e-124
+DCMUT+F+I+R3     -20592.613   41327.225 - 8.04e-123   41351.453 - 1.39e-122   41625.605 - 1.22e-124
+DAYHOFF+F+R3     -20596.477   41332.954 - 4.58e-124   41356.453 - 1.14e-123   41627.132 - 5.7e-125
+DAYHOFF+F+I+R4   -20587.325   41320.650 - 2.15e-121   41346.374 - 1.76e-121   41627.435 - 4.9e-125
+DAYHOFF+F+I+R3   -20593.648   41329.296 - 2.85e-123   41353.523 - 4.94e-123   41627.676 - 4.34e-125
+MTINV+F+I+R3     -20594.130   41330.260 - 1.76e-123   41354.487 - 3.05e-123   41628.640 - 2.68e-125
+MTINV+F+R3       -20597.788   41335.575 - 1.24e-124   41359.074 - 3.08e-124   41629.753 - 1.54e-125
+LG+I             -20679.735   41455.471 - 1.14e-150   41466.041 - 1.82e-147   41657.192 - 1.69e-131
+Q.PLANT+I+R3     -20679.346   41462.693 - 3.08e-152   41475.192 - 1.88e-149   41681.225 - 1.02e-136
+Q.PLANT+I+R4     -20673.534   41455.067 - 1.39e-150   41468.598 - 5.07e-148   41682.004 - 6.92e-137
+Q.PLANT+R4       -20676.639   41459.278 - 1.7e-151   41472.287 - 8.02e-149   41682.012 - 6.9e-137
+Q.PLANT+R3       -20686.064   41474.128 - 1.01e-154   41486.128 - 7.92e-152   41688.457 - 2.75e-138
+Q.PLANT+F+I+R4   -20628.944   41403.887 - 1.81e-139   41429.611 - 1.48e-139   41710.672 - 4.12e-143
+Q.PLANT+F+R4     -20632.694   41409.389 - 1.16e-140   41434.358 - 1.38e-140   41711.971 - 2.15e-143
+Q.PLANT+F+I+R3   -20636.295   41414.590 - 8.59e-142   41438.818 - 1.49e-141   41712.970 - 1.31e-143
+Q.PLANT+F+R3     -20643.185   41426.369 - 2.38e-144   41449.868 - 5.92e-144   41720.547 - 2.96e-145
+LG               -20722.290   41538.579 - 1.02e-168   41548.696 - 2.05e-165   41736.098 - 1.24e-148
+MTREV+F+I+R4     -20703.840   41553.679 - 5.39e-172   41579.403 - 4.41e-172   41860.464 - 1.23e-175
+MTREV+F+R4       -20707.455   41558.909 - 3.94e-173   41583.878 - 4.7e-173   41861.492 - 7.33e-176
+MTZOA+F+R4       -20711.607   41567.214 - 6.2e-175   41592.183 - 7.4e-175   41869.796 - 1.15e-177
+MTZOA+F+I+R4     -20708.682   41563.364 - 4.25e-174   41589.088 - 3.48e-174   41870.149 - 9.67e-178
+MTREV+F+I+R3     -20717.509   41577.019 - 4.6e-177   41601.246 - 7.96e-177   41875.399 -   7e-179
+MTREV+F+R3       -20722.255   41584.510 - 1.09e-178   41608.009 - 2.71e-178   41878.688 - 1.35e-179
+MTZOA+F+I+R3     -20721.204   41584.408 - 1.14e-178   41608.635 - 1.98e-178   41882.788 - 1.74e-180
+MTMET+F+R4       -20719.634   41583.267 - 2.02e-178   41608.237 - 2.42e-178   41885.850 - 3.76e-181
+MTMET+F+I+R4     -20717.861   41581.722 - 4.38e-178   41607.446 - 3.59e-178   41888.507 - 9.97e-182
+MTZOA+F+R3       -20727.206   41594.412 - 7.69e-181   41617.911 - 1.92e-180   41888.590 - 9.57e-182
+MTMET+F+I+R3     -20727.478   41596.957 - 2.16e-181   41621.184 - 3.73e-181   41895.337 - 3.28e-183
+MTMET+F+R3       -20732.036   41604.072 - 6.14e-183   41627.571 - 1.53e-182   41898.250 - 7.64e-184
+Q.MAMMAL+I+R3    -20791.965   41687.929 - 3.79e-201   41700.428 - 2.31e-198   41906.461 - 1.26e-185
+Q.MAMMAL+R4      -20791.619   41689.238 - 1.97e-201   41702.247 - 9.31e-199   41911.973 -   8e-187
+DCMUT+R4         -20792.396   41690.792 - 9.07e-202   41703.801 - 4.28e-199   41913.527 - 3.68e-187
+Q.MAMMAL+I+R4    -20789.752   41687.504 - 4.69e-201   41701.035 - 1.71e-198   41914.441 - 2.33e-187
+DAYHOFF+R4       -20793.553   41693.106 - 2.85e-202   41706.115 - 1.35e-199   41915.840 - 1.16e-187
+Q.MAMMAL+R3      -20801.652   41705.304 - 6.4e-205   41717.304 - 5.01e-202   41919.633 - 1.74e-188
+DCMUT+I+R4       -20792.838   41693.675 - 2.14e-202   41707.206 - 7.8e-200   41920.612 - 1.06e-188
+DCMUT+R3         -20802.739   41707.478 - 2.16e-205   41719.478 - 1.69e-202   41921.807 - 5.86e-189
+DAYHOFF+I+R4     -20793.699   41695.397 - 9.07e-203   41708.928 - 3.3e-200   41922.334 - 4.5e-189
+DCMUT+I+R3       -20800.410   41704.820 - 8.16e-205   41717.319 - 4.97e-202   41923.352 - 2.71e-189
+DAYHOFF+R3       -20803.930   41709.859 - 6.56e-206   41721.859 - 5.13e-203   41924.189 - 1.78e-189
+DAYHOFF+I+R3     -20801.585   41707.171 - 2.52e-205   41719.669 - 1.53e-202   41925.702 - 8.35e-190
+Q.MAMMAL+F+I+R3  -20756.086   41654.171 - 8.12e-194   41678.399 - 1.4e-193   41952.551 - 1.24e-195
+Q.MAMMAL+F+R4    -20755.191   41654.383 - 7.31e-194   41679.352 - 8.72e-194   41956.965 - 1.36e-196
+Q.MAMMAL+F+I+R4  -20752.607   41651.214 - 3.56e-193   41676.937 - 2.92e-193   41957.999 - 8.11e-197
+Q.MAMMAL+F+R3    -20766.359   41672.718 - 7.62e-198   41696.217 - 1.9e-197   41966.896 - 9.48e-199
+FLU+F+R4         -20798.640   41741.280 - 9.87e-213   41766.249 - 1.18e-212   42043.862 - 1.84e-215
+FLU+F+I+R4       -20796.389   41738.778 - 3.45e-212   41764.502 - 2.82e-212   42045.563 - 7.84e-216
+FLU+F+I+R3       -20807.007   41756.014 - 6.23e-216   41780.242 - 1.08e-215   42054.394 - 9.48e-218
+FLU+F+R3         -20813.702   41767.403 - 2.1e-218   41790.902 - 5.22e-218   42061.581 - 2.61e-219
+Q.BIRD+I+R3      -20934.397   41972.795 - 5.26e-263   41985.294 - 3.21e-260   42191.327 - 1.75e-247
+Q.BIRD+I+R4      -20930.348   41968.697 - 4.09e-262   41982.228 - 1.49e-259   42195.634 - 2.03e-248
+Q.BIRD+R4        -20934.318   41974.635 - 2.1e-263   41987.644 - 9.9e-261   42197.369 - 8.51e-249
+HIVB+F+I+R4      -20875.933   41897.866 - 9.82e-247   41923.589 - 8.04e-247   42204.651 - 2.23e-250
+HIVB+F+R4        -20879.229   41902.458 - 9.88e-248   41927.428 - 1.18e-247   42205.041 - 1.84e-250
+HIVB+F+I+R3      -20882.839   41907.679 - 7.26e-249   41931.906 - 1.26e-248   42206.059 - 1.1e-250
+Q.BIRD+R3        -20944.907   41991.814 - 3.9e-267   42003.814 - 3.05e-264   42206.144 - 1.06e-250
+HIVB+F+R3        -20888.372   41916.744 - 7.81e-251   41940.242 - 1.95e-250   42210.921 - 9.72e-252
+MTART+F+I+R4     -20896.151   41938.302 - 1.63e-255   41964.025 - 1.33e-255   42245.087 - 3.7e-259
+MTVER+F+R4       -20899.787   41943.574 - 1.17e-256   41968.543 - 1.39e-256   42246.157 - 2.17e-259
+MTVER+F+I+R4     -20896.761   41939.523 - 8.84e-256   41965.247 - 7.23e-256   42246.308 - 2.01e-259
+MTART+F+R4       -20901.000   41946.000 - 3.47e-257   41970.969 - 4.14e-257   42248.582 - 6.45e-260
+Q.BIRD+F+I+R3    -20907.058   41956.116 - 2.2e-259   41980.343 - 3.81e-259   42254.496 - 3.35e-261
+Q.BIRD+F+I+R4    -20901.715   41949.430 - 6.24e-258   41975.154 - 5.11e-258   42256.215 - 1.42e-261
+Q.BIRD+F+R4      -20906.136   41956.273 - 2.04e-259   41981.242 - 2.43e-259   42258.855 - 3.79e-262
+MTART+F+I+R3     -20915.008   41972.015 - 7.77e-263   41996.243 - 1.34e-262   42270.395 - 1.18e-264
+MTVER+F+I+R3     -20915.391   41972.782 - 5.3e-263   41997.009 - 9.17e-263   42271.162 - 8.06e-265
+Q.BIRD+F+R3      -20918.527   41977.054 - 6.26e-264   42000.552 - 1.56e-263   42271.231 - 7.79e-265
+MTVER+F+R3       -20920.179   41980.359 - 1.2e-264   42003.858 - 2.99e-264   42274.536 - 1.49e-265
+MTART+F+R3       -20925.516   41991.033 - 5.77e-267   42014.532 - 1.44e-266   42285.210 - 7.17e-268
+HIVB+R4          -20986.808   42079.616 - 3.35e-286   42092.625 - 1.58e-283   42302.350 - 1.36e-271
+HIVB+I+R3        -20990.729   42085.458 - 1.81e-287   42097.956 - 1.1e-284   42303.989 -   6e-272
+HIVB+I+R4        -20984.830   42077.661 - 8.91e-286   42091.192 - 3.24e-283   42304.598 - 4.42e-272
+HIVB+R3          -20994.763   42091.525 - 8.7e-289   42103.525 - 6.8e-286   42305.855 - 2.36e-272
+FLU+R4           -20990.277   42086.555 - 1.04e-287   42099.564 - 4.93e-285   42309.289 - 4.24e-273
+FLU+I+R4         -20988.599   42085.198 - 2.06e-287   42098.729 - 7.48e-285   42312.135 - 1.02e-273
+FLU+I+R3         -21000.358   42104.717 - 1.19e-291   42117.216 - 7.24e-289   42323.249 - 3.94e-276
+FLU+R3           -21005.601   42113.202 - 1.71e-293   42125.202 - 1.34e-290   42327.531 - 4.63e-277
+MTMAM+F+I+R4     -21040.722   42227.444 - 2.66e-318   42253.168 - 2.18e-318   42534.229 - 6.08e-322
+MTMAM+F+R4       -21047.058   42238.116 - 1.28e-320   42263.085 - 1.53e-320   42540.698 - 2.47e-323
+MTMAM+F+I+R3     -21064.505   42271.010 -        0   42295.238 -        0   42569.390 -        0
+MTMAM+F+R3       -21073.228   42286.455 -        0   42309.954 -        0   42580.633 -        0
+FLAVI+F+I+R4     -21170.606   42487.212 -        0   42512.936 -        0   42793.997 -        0
+FLAVI+F+R4       -21175.049   42494.099 -        0   42519.068 -        0   42796.682 -        0
+FLAVI+F+I+R3     -21190.078   42522.157 -        0   42546.384 -        0   42820.537 -        0
+FLAVI+F+R3       -21196.579   42533.159 -        0   42556.657 -        0   42827.336 -        0
+FLAVI+I+R4       -21344.038   42796.075 -        0   42809.606 -        0   43023.012 -        0
+FLAVI+R4         -21348.868   42803.735 -        0   42816.745 -        0   43026.470 -        0
+FLAVI+I+R3       -21364.344   42832.687 -        0   42845.186 -        0   43051.219 -        0
+FLAVI+R3         -21371.329   42844.658 -        0   42856.658 -        0   43058.988 -        0
+MTZOA+R4         -21390.013   42886.025 -        0   42899.034 -        0   43108.760 -        0
+MTZOA+I+R4       -21387.363   42882.725 -        0   42896.256 -        0   43109.662 -        0
+MTZOA+I+R3       -21400.457   42904.915 -        0   42917.413 -        0   43123.446 -        0
+MTZOA+R3         -21411.753   42925.506 -        0   42937.506 -        0   43139.835 -        0
+HIVW+F+I+R4      -21372.004   42890.008 -        0   42915.732 -        0   43196.793 -        0
+HIVW+F+R4        -21376.787   42897.574 -        0   42922.543 -        0   43200.157 -        0
+HIVW+F+I+R3      -21386.348   42914.696 -        0   42938.923 -        0   43213.076 -        0
+HIVW+F+R3        -21394.929   42929.859 -        0   42953.358 -        0   43224.036 -        0
+MTREV+I+R3       -21669.558   43443.115 -        0   43455.614 -        0   43661.647 -        0
+MTREV+I+R4       -21664.713   43437.427 -        0   43450.957 -        0   43664.364 -        0
+MTREV+R4         -21668.485   43442.971 -        0   43455.980 -        0   43665.705 -        0
+MTREV+R3         -21675.321   43452.641 -        0   43464.641 -        0   43666.970 -        0
+MTMET+R4         -21713.286   43532.572 -        0   43545.581 -        0   43755.307 -        0
+MTMET+I+R4       -21711.698   43531.395 -        0   43544.926 -        0   43758.332 -        0
+MTMET+I+R3       -21721.432   43546.863 -        0   43559.362 -        0   43765.395 -        0
+MTMET+R3         -21728.081   43558.162 -        0   43570.162 -        0   43772.491 -        0
+MTINV+R4         -21800.729   43707.459 -        0   43720.468 -        0   43930.193 -        0
+MTINV+I+R3       -21807.568   43719.135 -        0   43731.634 -        0   43937.667 -        0
+MTINV+I+R4       -21804.067   43716.135 -        0   43729.665 -        0   43943.072 -        0
+MTINV+R3         -21814.088   43730.176 -        0   43742.176 -        0   43944.506 -        0
+MTART+R4         -21876.090   43858.181 -        0   43871.190 -        0   44080.915 -        0
+MTART+I+R4       -21877.961   43863.922 -        0   43877.453 -        0   44090.859 -        0
+MTART+I+R3       -21888.241   43880.483 -        0   43892.982 -        0   44099.015 -        0
+MTART+R3         -21903.358   43908.717 -        0   43920.717 -        0   44123.046 -        0
+MTVER+R4         -21922.686   43951.371 -        0   43964.380 -        0   44174.106 -        0
+HIVW+R4          -21924.169   43954.339 -        0   43967.348 -        0   44177.073 -        0
+MTVER+I+R4       -21921.285   43950.571 -        0   43964.101 -        0   44177.508 -        0
+HIVW+I+R4        -21921.761   43951.523 -        0   43965.053 -        0   44178.460 -        0
+MTVER+I+R3       -21933.569   43971.137 -        0   43983.636 -        0   44189.669 -        0
+MTVER+R3         -21939.605   43981.210 -        0   43993.210 -        0   44195.539 -        0
+HIVW+I+R3        -21938.660   43981.319 -        0   43993.818 -        0   44199.851 -        0
+HIVW+R3          -21942.928   43987.855 -        0   43999.855 -        0   44202.185 -        0
+MTMAM+R4         -22062.366   44230.733 -        0   44243.742 -        0   44453.467 -        0
+MTMAM+I+R4       -22065.579   44239.158 -        0   44252.688 -        0   44466.095 -        0
+MTMAM+I+R3       -22079.755   44263.511 -        0   44276.010 -        0   44482.043 -        0
+MTMAM+R3         -22089.705   44281.409 -        0   44293.409 -        0   44495.739 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: PMB+R3
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 3 categories
+Site proportion and rates:  (0.0655,0.1509) (0.5484,0.7440) (0.3861,1.5076)
+
+ Category  Relative_rate  Proportion
+  1         0.1509         0.0655
+  2         0.7440         0.5484
+  3         1.5076         0.3861
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -20368.6229 (s.e. 274.8117)
+Unconstrained log-likelihood (without tree): -3064.0525
+Number of free parameters (#branches + #model parameters): 51
+Akaike information criterion (AIC) score: 40839.2459
+Corrected Akaike information criterion (AICc) score: 40851.2459
+Bayesian information criterion (BIC) score: 41053.5752
+
+Total tree length (sum of branch lengths): 19.3014
+Sum of internal branch lengths: 7.6907 (39.8455% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'OUR__VG0003|Botrytis_cinerea_binarnavirus_1|narna_levi' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--OUR__VG0003|Botrytis_cinerea_binarnavirus_1|narna_levi
+|
+|      +--OUR__VG0004|Botrytis_cinerea_binarnavirus_2|narna_levi
+|   +--| (91.3/92)
+|   |  +--REF__MK584836|Alternaria_tenuissima_narnavirus_1|narna_levi|RNA-dependent
++---| (100/100)
+|   |     +--OUR__VG0006|Botrytis_cinerea_binarnavirus_5|narna_levi
+|   |  +--| (99.8/100)
+|   |  |  +--REF__MK584835|Cladosporium_tenuissimum_narnavirus_1|narna_levi|RNA-dependent
+|   +--| (49.7/71)
+|      |                       +---------OUR__VG0036|Botrytis_cinerea_narnavirus_4|narna_levi
+|      |                    +--| (89.2/78)
+|      |                    |  |                        +--REF__V00642|Enterobacteria_phage_MS2|narna_levi|unknown
+|      |                    |  |                  +-----| (99/100)
+|      |                    |  |                  |     +----REF__X03869|Enterobacteria_phage_GA|narna_levi|unknown
+|      |                    |  +------------------| (100/100)
+|      |                    |                     |   +--REF__X07489|Enterobacteria_phage_SP|narna_levi|unknown
+|      |                    |                     +---| (96.2/98)
+|      |                    |                         +--REF__AF059242|Enterobacteria_phage_MX1|narna_levi|replicase
+|      |                 +--| (23.9/46)
+|      |                 |  +---------REF__LC150604|Fusarium_poae_narnavirus_1|narna_levi|RNA-dependent
+|      |              +--| (81.7/71)
+|      |              |  |      +-----REF__U90136|Saccharomyces_cerevisiae_narnavirus_23S|narna_levi|RNA-dependent
+|      |              |  |  +---| (99.6/100)
+|      |              |  |  |   +-----REF__MF176258|Point-Douro_narna-like_virus|narna_levi|RdRp
+|      |              |  +--| (97.8/98)
+|      |              |     +--------REF__AF039063|Saccharomyces_cerevisiae_narnavirus_20S_RNA|narna_levi|RNA-dependent
+|      |           +--| (92.5/90)
+|      |           |  +---------------------------OUR__VG0076|Heterobasidion_narna-like_virus_1|narna_levi
+|      |        +--| (92/95)
+|      |        |  |          +---REF__MF176347|Wilkie_narna-like_virus_1|narna_levi|RdRp
+|      |        |  |       +--| (91.8/96)
+|      |        |  |       |  +----REF__KU295727|Phytophthora_infestans_RNA_virus_4|narna_levi|RNA-dependent
+|      |        |  |  +----| (100/100)
+|      |        |  |  |    |   +**REF__MN698828|Matryoshka_RNA_virus_1.1|narna_levi|RNA-dependent
+|      |        |  |  |    +---| (100/100)
+|      |        |  |  |        +--REF__MN698829|Matryoshka_RNA_virus_1.2|narna_levi|RNA-dependent
+|      |        |  +--| (97.9/98)
+|      |        |     +-----------REF__KU935604|Leptomonas_seymouri_Narna-like_virus_1|narna_levi|putative
+|      |     +--| (96.8/96)
+|      |     |  +-------------REF__MF176348|Wilkie_narna-like_virus_2|narna_levi|RdRp
+|      +-----| (100/100)
+|            |       +----REF__MH192990|Aspergillus_fumigatus_narnavirus_2|narna_levi|RNA-dependent
+|            +-------| (100/100)
+|                    |  +--REF__MK584834|Neofusicoccum_parvum_narnavirus_2|narna_levi|RNA-dependent
+|                    +--| (94.9/98)
+|                       +--REF__LC150605|Fusarium_poae_narnavirus_2|narna_levi|RNA-dependent
+|
++--OUR__VG0005|Botrytis_cinerea_binarnavirus_3|narna_levi
+
+Tree in newick format:
+
+(OUR__VG0003|Botrytis_cinerea_binarnavirus_1|narna_levi:0.1132950001,((OUR__VG0004|Botrytis_cinerea_binarnavirus_2|narna_levi:0.2821991802,REF__MK584836|Alternaria_tenuissima_narnavirus_1|narna_levi|RNA-dependent:0.2668632748)91.3/92:0.1022960427,((OUR__VG0006|Botrytis_cinerea_binarnavirus_5|narna_levi:0.1822581697,REF__MK584835|Cladosporium_tenuissimum_narnavirus_1|narna_levi|RNA-dependent:0.1943406374)99.8/100:0.2490405181,(((((((OUR__VG0036|Botrytis_cinerea_narnavirus_4|narna_levi:0.8280428618,((REF__V00642|Enterobacteria_phage_MS2|narna_levi|unknown:0.2889273050,REF__X03869|Enterobacteria_phage_GA|narna_levi|unknown:0.4012288732)99/100:0.4958733550,(REF__X07489|Enterobacteria_phage_SP|narna_levi|unknown:0.2859425773,REF__AF059242|Enterobacteria_phage_MX1|narna_levi|replicase:0.2651082672)96.2/98:0.3661574735)100/100:1.5060888130)89.2/78:0.2149770796,REF__LC150604|Fusarium_poae_narnavirus_1|narna_levi|RNA-dependent:0.8217997242)23.9/46:0.1337390091,((REF__U90136|Saccharomyces_cerevisiae_narnavirus_23S|narna_levi|RNA-dependent:0.5133077714,REF__MF176258|Point-Douro_narna-like_virus|narna_levi|RdRp:0.4804907611)99.6/100:0.3313744964,REF__AF039063|Saccharomyces_cerevisiae_narnavirus_20S_RNA|narna_levi|RNA-dependent:0.7214512883)97.8/98:0.2835355485)81.7/71:0.1382568873,OUR__VG0076|Heterobasidion_narna-like_virus_1|narna_levi:2.2500606003)92.5/90:0.2975891354,(((REF__MF176347|Wilkie_narna-like_virus_1|narna_levi|RdRp:0.3259207236,REF__KU295727|Phytophthora_infestans_RNA_virus_4|narna_levi|RNA-dependent:0.4309835741)91.8/96:0.1229064402,(REF__MN698828|Matryoshka_RNA_virus_1.1|narna_levi|RNA-dependent:0.0000023707,REF__MN698829|Matryoshka_RNA_virus_1.2|narna_levi|RNA-dependent:0.0119888396)100/100:0.3709414377)100/100:0.4634671616,REF__KU935604|Leptomonas_seymouri_Narna-like_virus_1|narna_levi|putative:0.9927768162)97.9/98:0.2965181181)92/95:0.2376145737,REF__MF176348|Wilkie_narna-like_virus_2|narna_levi|RdRp:1.0974660207)96.8/96:0.2986598080,(REF__MH192990|Aspergillus_fumigatus_narnavirus_2|narna_levi|RNA-dependent:0.4051434911,(REF__MK584834|Neofusicoccum_parvum_narnavirus_2|narna_levi|RNA-dependent:0.1678223591,REF__LC150605|Fusarium_poae_narnavirus_2|narna_levi|RNA-dependent:0.1377535285)94.9/98:0.1929160666)100/100:0.6486247751)100/100:0.5234805657)49.7/71:0.1050194558)100/100:0.3116649455,OUR__VG0005|Botrytis_cinerea_binarnavirus_3|narna_levi:0.1455027655);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -20368.622830
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--OUR__VG0003|Botrytis_cinerea_binarnavirus_1|narna_levi
+|
+|      +--OUR__VG0004|Botrytis_cinerea_binarnavirus_2|narna_levi
+|   +--| (92)
+|   |  +--REF__MK584836|Alternaria_tenuissima_narnavirus_1|narna_levi|RNA-dependent
++---| (100)
+|   |     +--OUR__VG0006|Botrytis_cinerea_binarnavirus_5|narna_levi
+|   |  +--| (100)
+|   |  |  +--REF__MK584835|Cladosporium_tenuissimum_narnavirus_1|narna_levi|RNA-dependent
+|   +--| (71)
+|      |                       +---------OUR__VG0036|Botrytis_cinerea_narnavirus_4|narna_levi
+|      |                    +--| (78)
+|      |                    |  |                        +--REF__V00642|Enterobacteria_phage_MS2|narna_levi|unknown
+|      |                    |  |                  +-----| (100)
+|      |                    |  |                  |     +----REF__X03869|Enterobacteria_phage_GA|narna_levi|unknown
+|      |                    |  +------------------| (100)
+|      |                    |                     |   +--REF__X07489|Enterobacteria_phage_SP|narna_levi|unknown
+|      |                    |                     +---| (98)
+|      |                    |                         +--REF__AF059242|Enterobacteria_phage_MX1|narna_levi|replicase
+|      |                 +--| (46)
+|      |                 |  +---------REF__LC150604|Fusarium_poae_narnavirus_1|narna_levi|RNA-dependent
+|      |              +--| (71)
+|      |              |  |      +-----REF__U90136|Saccharomyces_cerevisiae_narnavirus_23S|narna_levi|RNA-dependent
+|      |              |  |  +---| (100)
+|      |              |  |  |   +-----REF__MF176258|Point-Douro_narna-like_virus|narna_levi|RdRp
+|      |              |  +--| (98)
+|      |              |     +--------REF__AF039063|Saccharomyces_cerevisiae_narnavirus_20S_RNA|narna_levi|RNA-dependent
+|      |           +--| (90)
+|      |           |  +---------------------------OUR__VG0076|Heterobasidion_narna-like_virus_1|narna_levi
+|      |        +--| (95)
+|      |        |  |          +---REF__MF176347|Wilkie_narna-like_virus_1|narna_levi|RdRp
+|      |        |  |       +--| (96)
+|      |        |  |       |  +----REF__KU295727|Phytophthora_infestans_RNA_virus_4|narna_levi|RNA-dependent
+|      |        |  |  +----| (100)
+|      |        |  |  |    |   +--REF__MN698828|Matryoshka_RNA_virus_1.1|narna_levi|RNA-dependent
+|      |        |  |  |    +---| (100)
+|      |        |  |  |        +--REF__MN698829|Matryoshka_RNA_virus_1.2|narna_levi|RNA-dependent
+|      |        |  +--| (98)
+|      |        |     +-----------REF__KU935604|Leptomonas_seymouri_Narna-like_virus_1|narna_levi|putative
+|      |     +--| (96)
+|      |     |  +-------------REF__MF176348|Wilkie_narna-like_virus_2|narna_levi|RdRp
+|      +-----| (100)
+|            |       +----REF__MH192990|Aspergillus_fumigatus_narnavirus_2|narna_levi|RNA-dependent
+|            +-------| (100)
+|                    |  +--REF__MK584834|Neofusicoccum_parvum_narnavirus_2|narna_levi|RNA-dependent
+|                    +--| (98)
+|                       +--REF__LC150605|Fusarium_poae_narnavirus_2|narna_levi|RNA-dependent
+|
++--OUR__VG0005|Botrytis_cinerea_binarnavirus_3|narna_levi
+
+
+Consensus tree in newick format: 
+
+(OUR__VG0003|Botrytis_cinerea_binarnavirus_1|narna_levi:0.1133521388,((OUR__VG0004|Botrytis_cinerea_binarnavirus_2|narna_levi:0.2822200556,REF__MK584836|Alternaria_tenuissima_narnavirus_1|narna_levi|RNA-dependent:0.2667979967)92:0.1023917261,((OUR__VG0006|Botrytis_cinerea_binarnavirus_5|narna_levi:0.1822877461,REF__MK584835|Cladosporium_tenuissimum_narnavirus_1|narna_levi|RNA-dependent:0.1942810158)100:0.2490988979,(((((((OUR__VG0036|Botrytis_cinerea_narnavirus_4|narna_levi:0.8271043640,((REF__V00642|Enterobacteria_phage_MS2|narna_levi|unknown:0.2889699530,REF__X03869|Enterobacteria_phage_GA|narna_levi|unknown:0.4007831666)100:0.4953758147,(REF__X07489|Enterobacteria_phage_SP|narna_levi|unknown:0.2859541162,REF__AF059242|Enterobacteria_phage_MX1|narna_levi|replicase:0.2648144659)98:0.3660179636)100:1.5050314571)78:0.2152454256,REF__LC150604|Fusarium_poae_narnavirus_1|narna_levi|RNA-dependent:0.8215072388)46:0.1336226596,((REF__U90136|Saccharomyces_cerevisiae_narnavirus_23S|narna_levi|RNA-dependent:0.5131712686,REF__MF176258|Point-Douro_narna-like_virus|narna_levi|RdRp:0.4801913566)100:0.3311942197,REF__AF039063|Saccharomyces_cerevisiae_narnavirus_20S_RNA|narna_levi|RNA-dependent:0.7211999653)98:0.2834779965)71:0.1401854714,OUR__VG0076|Heterobasidion_narna-like_virus_1|narna_levi:2.2485157063)90:0.2960724324,(((REF__MF176347|Wilkie_narna-like_virus_1|narna_levi|RdRp:0.3258618516,REF__KU295727|Phytophthora_infestans_RNA_virus_4|narna_levi|RNA-dependent:0.4307956262)96:0.1231046161,(REF__MN698828|Matryoshka_RNA_virus_1.1|narna_levi|RNA-dependent:0.0000024920,REF__MN698829|Matryoshka_RNA_virus_1.2|narna_levi|RNA-dependent:0.0119839841)100:0.3706685138)100:0.4633372969,REF__KU935604|Leptomonas_seymouri_Narna-like_virus_1|narna_levi|putative:0.9924034924)98:0.2967224858)95:0.2376777893,REF__MF176348|Wilkie_narna-like_virus_2|narna_levi|RdRp:1.0971428759)96:0.2985890202,(REF__MH192990|Aspergillus_fumigatus_narnavirus_2|narna_levi|RNA-dependent:0.4053245000,(REF__MK584834|Neofusicoccum_parvum_narnavirus_2|narna_levi|RNA-dependent:0.1678397531,REF__LC150605|Fusarium_poae_narnavirus_2|narna_levi|RNA-dependent:0.1376887804)98:0.1927196749)100:0.6486893066)100:0.5232667310)71:0.1050055649)100:0.3115982251,OUR__VG0005|Botrytis_cinerea_binarnavirus_3|narna_levi:0.1454547584);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/07_phylogeny/trees/narna_levi.treefile -m "PMB+R3{0.0654638,0.150862,0.548395,0.743964,0.386141,1.50758}" --length 494
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/07_phylogeny/trees/narna_levi.trim.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/07_phylogeny/trees/narna_levi.trim.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec  3 13:39:46 2026
+Total CPU time used: 168.839735 seconds (0h:2m:48s)
+Total wall-clock time used: 74.37934399 seconds (0h:1m:14s)
+

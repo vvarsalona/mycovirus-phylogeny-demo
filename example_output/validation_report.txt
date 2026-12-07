@@ -1,0 +1,9 @@
+--- Binarnavirus/narnavirus/Matryoshka validation (key paper test case) ---
+Binarnavirus tips found (4): ['OUR__VG0003|Botrytis_cinerea_binarnavirus_1|narna_levi', 'OUR__VG0005|Botrytis_cinerea_binarnavirus_3|narna_levi', 'OUR__VG0004|Botrytis_cinerea_binarnavirus_2|narna_levi', 'OUR__VG0006|Botrytis_cinerea_binarnavirus_5|narna_levi']
+Matryoshka tips found (2): ['REF__MN698828|Matryoshka_RNA_virus_1.1|narna_levi|RNA-dependent', 'REF__MN698829|Matryoshka_RNA_virus_1.2|narna_levi|RNA-dependent']
+True-narnavirus tips found (6): ['REF__MF176348|Wilkie_narna-like_virus_2|narna_levi|RdRp', 'REF__U90136|Saccharomyces_cerevisiae_narnavirus_23S|narna_levi|RNA-dependent', 'REF__MF176258|Point-Douro_narna-like_virus|narna_levi|RdRp', 'REF__AF039063|Saccharomyces_cerevisiae_narnavirus_20S_RNA|narna_levi|RNA-dependent', 'REF__LC150604|Fusarium_poae_narnavirus_1|narna_levi|RNA-dependent', 'OUR__VG0036|Botrytis_cinerea_narnavirus_4|narna_levi']
+MRCA of binarnavirus tips contains 6 leaves: ['OUR__VG0003|Botrytis_cinerea_binarnavirus_1|narna_levi', 'OUR__VG0004|Botrytis_cinerea_binarnavirus_2|narna_levi', 'OUR__VG0005|Botrytis_cinerea_binarnavirus_3|narna_levi', 'OUR__VG0006|Botrytis_cinerea_binarnavirus_5|narna_levi', 'REF__MK584835|Cladosporium_tenuissimum_narnavirus_1|narna_levi|RNA-dependent', 'REF__MK584836|Alternaria_tenuissima_narnavirus_1|narna_levi|RNA-dependent']
+Extra (non-BcBNV) members pulled into this clade: ['REF__MK584835|Cladosporium_tenuissimum_narnavirus_1|narna_levi|RNA-dependent', 'REF__MK584836|Alternaria_tenuissima_narnavirus_1|narna_levi|RNA-dependent']
+That clade overlaps with Matryoshka RNA virus tips: False
+That clade overlaps with true-narnavirus tips: False
+RESULT: PASS -- binarnavirus clade (BcBNV1/2/3/5, plus only its known non-Botrytis Binarnavirus-genus relatives) is cleanly separated from true narnaviruses and Matryoshka RNA virus 1, matching the paper.

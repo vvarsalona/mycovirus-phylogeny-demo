@@ -1,0 +1,5 @@
+# everything the pipeline generates -- re-create it by running the scripts
+results/
+logs/
+.DS_Store
+__pycache__/

@@ -1,0 +1,15 @@
+# Minimal environment for this demo (works on macOS and Linux, incl. VT ARC).
+#   conda env create -f envs/mycoviro-phylo.yml
+#   conda activate mycoviro-phylo
+name: mycoviro-phylo
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - mafft>=7.5
+  - trimal>=1.4
+  - iqtree>=2.2
+  - entrez-direct
+  - biopython>=1.80
+  - matplotlib
